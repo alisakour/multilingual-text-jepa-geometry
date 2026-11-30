@@ -1,0 +1,6 @@
+evaluation/data/
+evaluation/massive_sensitivity/
+evaluation/massive_sensitivity_baselines/
+evaluation/*_results.zip
+__pycache__/
+*.pyc

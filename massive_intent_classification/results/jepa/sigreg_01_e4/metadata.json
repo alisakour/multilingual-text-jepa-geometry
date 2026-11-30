@@ -1,0 +1,27 @@
+{
+  "checkpoint": "sigreg_01_e4",
+  "repo": "maktzgls/bert-jepa-sigreg-opus100-5lang-sigreg",
+  "revision_requested": "b2848e5015557beb65746e3ddc5106b62730f411",
+  "revision_resolved": "b2848e5015557beb65746e3ddc5106b62730f411",
+  "weights_sha256": "bf392d66b980e9c82ad0264e30bc82b4603e91b326acbf8a1f2238d50c4dc482",
+  "dataset_sha256": "4cba5faa11c71437928e17cb1b9b3d8b8e727e7ea363a3a9a8045e19c0491577",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.4",
+  "sklearn": "1.6.1",
+  "gpu": "Tesla T4",
+  "batch_size": 32,
+  "max_length": 128,
+  "regularization_grid": [
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "probe_protocols": [
+    "raw",
+    "centered"
+  ],
+  "selection": "English dev macro-F1 among converged candidates; ties favor smaller C",
+  "centering": "English training feature mean only"
+}

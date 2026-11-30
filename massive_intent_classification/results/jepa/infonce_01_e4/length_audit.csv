@@ -1,0 +1,7 @@
+checkpoint,split,language,protocol,n,max_tokens,n_over_128
+infonce_01_e4,train,en,raw,11514,45,0
+infonce_01_e4,dev,en,raw,2033,34,0
+infonce_01_e4,test,en,raw,2974,72,0
+infonce_01_e4,test,ar,raw,2974,72,0
+infonce_01_e4,test,zh,raw,2974,50,0
+infonce_01_e4,test,fr,raw,2974,113,0

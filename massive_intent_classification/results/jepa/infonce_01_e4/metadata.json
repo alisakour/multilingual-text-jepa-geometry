@@ -1,0 +1,27 @@
+{
+  "checkpoint": "infonce_01_e4",
+  "repo": "maktzgls/bert-jepa-infonce-opus100-5lang-infonce",
+  "revision_requested": "6cdb7c65d6a636c73033cd72b096bf0fa5e3bdec",
+  "revision_resolved": "6cdb7c65d6a636c73033cd72b096bf0fa5e3bdec",
+  "weights_sha256": "b6b0393462abb87bcfff6d7d2eaf9ead00485e997d16463a4870fd0e5669dab7",
+  "dataset_sha256": "4cba5faa11c71437928e17cb1b9b3d8b8e727e7ea363a3a9a8045e19c0491577",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.4",
+  "sklearn": "1.6.1",
+  "gpu": "Tesla T4",
+  "batch_size": 32,
+  "max_length": 128,
+  "regularization_grid": [
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "probe_protocols": [
+    "raw",
+    "centered"
+  ],
+  "selection": "English dev macro-F1 among converged candidates; ties favor smaller C",
+  "centering": "English training feature mean only"
+}
