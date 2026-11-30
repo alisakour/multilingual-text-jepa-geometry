@@ -1,0 +1,722 @@
+{
+  "dataset": "Helsinki-NLP/opus-100",
+  "dataset_revision": "805090dc28bf78897da9641cdf08b61287580df9",
+  "checkpoint": "maktzgls/bert-jepa-sigreg-opus100-5lang-sigreg",
+  "checkpoint_revision": "b2848e5015557beb65746e3ddc5106b62730f411",
+  "pairs": [
+    "de-en",
+    "en-fr",
+    "en-es",
+    "en-ja",
+    "ar-en"
+  ],
+  "pairs_per_batch": 16,
+  "batches_per_pair": 2,
+  "blocks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "max_length": 256,
+  "directions": 256,
+  "integration_points": 17,
+  "t_max": 3,
+  "coefficients": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1
+  ],
+  "reference_lambda": 0.1,
+  "split": "train",
+  "pool_size": 4096,
+  "modes": [
+    "eval",
+    "train"
+  ],
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.1",
+  "gpu": "Tesla T4",
+  "python": "3.13.16",
+  "sample_records": {
+    "de-en": [
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 1556
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 1770
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 869
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 1094
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 1580
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 2190
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 3148
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 2416
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 1067
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 3799
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 1942
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 4061
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 1346
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 2444
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 1111
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 3878
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 2214
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 1766
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 3575
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 4023
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 3379
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 598
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 4251
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 4163
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 384
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 2512
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 3801
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 1491
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 1464
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 3422
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 4647
+      },
+      {
+        "shard": "de-en/train-00000-of-00001.parquet",
+        "row": 317
+      }
+    ],
+    "en-fr": [
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 4244
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 3287
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 1545
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 2969
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 3747
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 3580
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 2580
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 2164
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 3495
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 1223
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 1070
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 3485
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 2714
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 3345
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 1285
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 1957
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 2665
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 670
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 4441
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 1841
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 1829
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 4248
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 1232
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 3878
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 2339
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 1361
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 596
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 839
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 3337
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 4235
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 4219
+      },
+      {
+        "shard": "en-fr/train-00000-of-00001.parquet",
+        "row": 1896
+      }
+    ],
+    "en-es": [
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 3749
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 2427
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 491
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 3617
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 4229
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 3549
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 3914
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 2712
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 3227
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 4512
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 3124
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 2394
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 3503
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 474
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 1119
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 1823
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 3218
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 1874
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 1756
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 4490
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 3228
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 4720
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 3537
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 3949
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 3744
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 2805
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 4044
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 2485
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 899
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 4026
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 1011
+      },
+      {
+        "shard": "en-es/train-00000-of-00001.parquet",
+        "row": 4662
+      }
+    ],
+    "en-ja": [
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 5762
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 5878
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 6823
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 4823
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 2755
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 5008
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 5396
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 6670
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 6135
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 1251
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 4715
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 6159
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 6107
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 5251
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 3448
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 3740
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 6117
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 692
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 1859
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 493
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 937
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 3760
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 5623
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 6863
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 6734
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 285
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 261
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 2412
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 5747
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 5616
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 5812
+      },
+      {
+        "shard": "en-ja/train-00000-of-00001.parquet",
+        "row": 2775
+      }
+    ],
+    "ar-en": [
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 51
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 2948
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 3587
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 4998
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 2123
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 4002
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 3591
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 4584
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 2597
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 4049
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 3968
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 2963
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 4647
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 2827
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 1245
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 3047
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 634
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 4198
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 3200
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 3223
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 1586
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 3247
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 2581
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 2703
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 4697
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 1886
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 2400
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 4867
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 4754
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 4822
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 3597
+      },
+      {
+        "shard": "ar-en/train-00000-of-00001.parquet",
+        "row": 2185
+      }
+    ]
+  },
+  "sample_sha256": "4e43a0bd3eb5e806803fcc92925845dbbb064e0efbdaf5ca6592bcd831885b48",
+  "verified_weight_sha256": "bf392d66b980e9c82ad0264e30bc82b4603e91b326acbf8a1f2238d50c4dc482",
+  "parameter_counts": {
+    "1": 7087872,
+    "2": 7087872,
+    "3": 7087872,
+    "4": 7087872,
+    "5": 7087872,
+    "6": 7087872,
+    "7": 7087872,
+    "8": 7087872,
+    "9": 7087872,
+    "10": 7087872,
+    "11": 7087872,
+    "12": 7087872
+  },
+  "dropout": {
+    "hidden": 0.1,
+    "attention": 0.1
+  }
+}
