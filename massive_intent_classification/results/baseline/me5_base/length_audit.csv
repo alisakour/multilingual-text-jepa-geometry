@@ -1,0 +1,13 @@
+checkpoint,split,language,protocol,n,max_tokens,n_over_128
+me5_base,train,en,raw,11514,45,0
+me5_base,dev,en,raw,2033,34,0
+me5_base,test,en,raw,2974,72,0
+me5_base,test,ar,raw,2974,72,0
+me5_base,test,zh,raw,2974,50,0
+me5_base,test,fr,raw,2974,113,0
+me5_base,train,en,e5_query,11514,48,0
+me5_base,dev,en,e5_query,2033,37,0
+me5_base,test,en,e5_query,2974,75,0
+me5_base,test,ar,e5_query,2974,75,0
+me5_base,test,zh,e5_query,2974,53,0
+me5_base,test,fr,e5_query,2974,116,0

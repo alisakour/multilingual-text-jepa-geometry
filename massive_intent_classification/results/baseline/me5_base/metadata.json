@@ -1,0 +1,28 @@
+{
+  "checkpoint": "me5_base",
+  "repo": "intfloat/multilingual-e5-base",
+  "revision_requested": "main",
+  "revision_resolved": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "weights_sha256": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+  "dataset_sha256": "4cba5faa11c71437928e17cb1b9b3d8b8e727e7ea363a3a9a8045e19c0491577",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.4",
+  "sklearn": "1.6.1",
+  "gpu": "Tesla T4",
+  "batch_size": 32,
+  "max_length": 128,
+  "regularization_grid": [
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "probe_protocols": [
+    "raw",
+    "centered",
+    "e5_query"
+  ],
+  "selection": "English dev macro-F1 among converged candidates; ties favor smaller C",
+  "centering": "English training feature mean only"
+}

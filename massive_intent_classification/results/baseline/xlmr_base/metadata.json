@@ -1,0 +1,27 @@
+{
+  "checkpoint": "xlmr_base",
+  "repo": "FacebookAI/xlm-roberta-base",
+  "revision_requested": "main",
+  "revision_resolved": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+  "weights_sha256": "6fd4797bc397c3b8b55d6bb5740366b57e6a3ce91c04c77f22aafc0c128e6feb",
+  "dataset_sha256": "4cba5faa11c71437928e17cb1b9b3d8b8e727e7ea363a3a9a8045e19c0491577",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.4",
+  "sklearn": "1.6.1",
+  "gpu": "Tesla T4",
+  "batch_size": 32,
+  "max_length": 128,
+  "regularization_grid": [
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "probe_protocols": [
+    "raw",
+    "centered"
+  ],
+  "selection": "English dev macro-F1 among converged candidates; ties favor smaller C",
+  "centering": "English training feature mean only"
+}

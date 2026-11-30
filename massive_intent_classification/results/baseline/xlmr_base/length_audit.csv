@@ -1,0 +1,7 @@
+checkpoint,split,language,protocol,n,max_tokens,n_over_128
+xlmr_base,train,en,raw,11514,45,0
+xlmr_base,dev,en,raw,2033,34,0
+xlmr_base,test,en,raw,2974,72,0
+xlmr_base,test,ar,raw,2974,72,0
+xlmr_base,test,zh,raw,2974,50,0
+xlmr_base,test,fr,raw,2974,113,0
