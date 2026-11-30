@@ -1,0 +1,16 @@
+{
+  "definition": "exp(entropy of normalized singular values of centered float64 representations)",
+  "assignment_seeds": [
+    42,
+    17,
+    101,
+    202,
+    303
+  ],
+  "n_facts": 858,
+  "rank_records": 1024,
+  "partition_overlap_checks": 768,
+  "pilot_rank_checks": 128,
+  "shared_swapped_max_abs_rank_difference": 0.0,
+  "note": "Rank is a monolingual statistic. Complement averaging makes shared and swapped ranks identical by construction. Seeds are assignments, not training replicates."
+}
