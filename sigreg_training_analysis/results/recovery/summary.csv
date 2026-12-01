@@ -1,0 +1,2 @@
+condition,updates,mean_mlm_loss,mean_preclip_norm,clipping_fraction,mean_block12_update,mean_block4_update,mean_seconds,max_allocated_gib,max_reserved_gib
+scaled_same_l12_recovery,100,2.135432492494583,70.53076936721801,1.0,0.013677984686792441,0.014078890585900308,0.460578503459983,5.680481433868408,7.521484375
