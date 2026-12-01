@@ -1,0 +1,5 @@
+condition,status,reason
+mlm_only,completed,
+unit_l12,completed,
+scaled_match_l12,completed,
+scaled_same_l12,stopped,Non-finite combined gradient norm
