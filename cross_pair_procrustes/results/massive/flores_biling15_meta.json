@@ -1,0 +1,24 @@
+{
+  "dataset": "massive",
+  "checkpoint": "flores_biling15",
+  "group": "15lang_flores",
+  "repo": "maktzgls/bert-jepa-infonce-bilingual-15lang-flores-flores-15lang-infonce-bilingual",
+  "revision_requested": "main",
+  "revision_resolved": "439fc65b2fbf6b15f4002874782f5e4b5d3241ed",
+  "lambda_metadata": 1.0,
+  "epoch": 50,
+  "recorded_steps": 21950,
+  "weights_sha256": "ce7f904aef930e7af5eb02a4aa8f29e480a4e712681b6e30b1b013eab0767216",
+  "dense_sha256": null,
+  "has_dense_head": false,
+  "layers": [
+    9,
+    12
+  ],
+  "n_examples": 2974,
+  "max_length": 128,
+  "batch_size": 32,
+  "dtype": "float32",
+  "torch": "2.14.1+cu130",
+  "gpu": "Tesla T4"
+}

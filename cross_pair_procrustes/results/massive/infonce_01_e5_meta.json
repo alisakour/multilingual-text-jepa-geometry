@@ -1,0 +1,24 @@
+{
+  "dataset": "massive",
+  "checkpoint": "infonce_01_e5",
+  "group": "5lang_infonce_01",
+  "repo": "maktzgls/bert-jepa-infonce-opus100-5lang-infonce",
+  "revision_requested": "ca1fe2239c9e22ff746e4e634ec33b15d617414f",
+  "revision_resolved": "ca1fe2239c9e22ff746e4e634ec33b15d617414f",
+  "lambda_metadata": 0.1,
+  "epoch": 5,
+  "recorded_steps": 3905,
+  "weights_sha256": "d88acfa56ff2459ab2f22a5641e9578227aec90d124a0aca237aeade6eefea11",
+  "dense_sha256": null,
+  "has_dense_head": false,
+  "layers": [
+    9,
+    12
+  ],
+  "n_examples": 2974,
+  "max_length": 128,
+  "batch_size": 32,
+  "dtype": "float32",
+  "torch": "2.14.1+cu130",
+  "gpu": "Tesla T4"
+}

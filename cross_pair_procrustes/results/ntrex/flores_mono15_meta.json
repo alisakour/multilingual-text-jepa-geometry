@@ -1,0 +1,24 @@
+{
+  "dataset": "ntrex",
+  "checkpoint": "flores_mono15",
+  "group": "15lang_flores",
+  "repo": "maktzgls/bert-jepa-infonce-monolingual-15lang-flores-flores-15lang-infonce-monolingual",
+  "revision_requested": "main",
+  "revision_resolved": "4b36a8a63e171394b97e5e02a4e3b292037cc28d",
+  "lambda_metadata": 1.0,
+  "epoch": 50,
+  "recorded_steps": 21950,
+  "weights_sha256": "4a35670f66b6da37a2197b74a1aae745ef5a84331e66d0a31553a55cc3d360aa",
+  "dense_sha256": null,
+  "has_dense_head": false,
+  "layers": [
+    9,
+    12
+  ],
+  "n_examples": 1997,
+  "max_length": 256,
+  "batch_size": 32,
+  "dtype": "float32",
+  "torch": "2.14.1+cu130",
+  "gpu": "Tesla T4"
+}

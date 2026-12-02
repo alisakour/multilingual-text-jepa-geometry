@@ -1,0 +1,24 @@
+{
+  "dataset": "massive",
+  "checkpoint": "labse",
+  "group": "supervised_upper_bound",
+  "repo": "sentence-transformers/LaBSE",
+  "revision_requested": "main",
+  "revision_resolved": "836121a0533e5664b21c7aacc5d22951f2b8b25b",
+  "lambda_metadata": null,
+  "epoch": 0,
+  "recorded_steps": 0,
+  "weights_sha256": "77d8e1f2dbab6eb5d3c261ce9d3dbf1e3c69e02938c95f934f94f42c22dfa31f",
+  "dense_sha256": "f866c945fa2147ce4940c8ead0b4b20af4217e0f4664bd35f41c2a0967c4fe77",
+  "has_dense_head": true,
+  "layers": [
+    9,
+    12
+  ],
+  "n_examples": 2974,
+  "max_length": 128,
+  "batch_size": 32,
+  "dtype": "float32",
+  "torch": "2.14.1+cu130",
+  "gpu": "Tesla T4"
+}

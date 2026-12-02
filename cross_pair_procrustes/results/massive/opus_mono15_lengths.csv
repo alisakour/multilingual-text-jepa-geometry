@@ -1,0 +1,5 @@
+dataset,checkpoint,language,n_examples,max_length,n_over_limit,pct_over_limit,max_tokens,mean_tokens
+massive,opus_mono15,en,2974,128,0,0.0,72,10.029926025554808
+massive,opus_mono15,ar,2974,128,0,0.0,72,10.335574983187627
+massive,opus_mono15,zh,2974,128,0,0.0,50,9.561197041022192
+massive,opus_mono15,fr,2974,128,0,0.0,113,12.83759246805649

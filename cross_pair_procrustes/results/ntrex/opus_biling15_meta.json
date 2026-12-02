@@ -1,0 +1,24 @@
+{
+  "dataset": "ntrex",
+  "checkpoint": "opus_biling15",
+  "group": "15lang_opus",
+  "repo": "maktzgls/bert-jepa-infonce-bilingual-15lang-opus100-15lang-infonce-bilingual",
+  "revision_requested": "main",
+  "revision_resolved": "ef6b4f45574cec9f4d732ab160673e89b2d558af",
+  "lambda_metadata": 1.0,
+  "epoch": 10,
+  "recorded_steps": 21870,
+  "weights_sha256": "cc35ee9adc0c2f83b1e6acdfa528c0314508f206ee1a7f3741d1ede453ffd03b",
+  "dense_sha256": null,
+  "has_dense_head": false,
+  "layers": [
+    9,
+    12
+  ],
+  "n_examples": 1997,
+  "max_length": 256,
+  "batch_size": 32,
+  "dtype": "float32",
+  "torch": "2.14.1+cu130",
+  "gpu": "Tesla T4"
+}

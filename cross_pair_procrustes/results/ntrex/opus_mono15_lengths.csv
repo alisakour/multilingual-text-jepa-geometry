@@ -1,0 +1,5 @@
+dataset,checkpoint,language,n_examples,max_length,n_over_limit,pct_over_limit,max_tokens,mean_tokens
+ntrex,opus_mono15,en,1997,256,0,0.0,108,31.622433650475713
+ntrex,opus_mono15,ar,1997,256,0,0.0,122,37.68152228342514
+ntrex,opus_mono15,zh,1997,256,0,0.0,158,30.74111166750125
+ntrex,opus_mono15,fr,1997,256,0,0.0,132,39.656484727090636
