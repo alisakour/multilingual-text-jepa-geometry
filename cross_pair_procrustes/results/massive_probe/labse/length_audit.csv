@@ -1,0 +1,7 @@
+checkpoint,split,language,protocol,n,max_tokens,n_over_128
+labse,train,en,raw,11514,39,0
+labse,dev,en,raw,2033,31,0
+labse,test,en,raw,2974,64,0
+labse,test,ar,raw,2974,66,0
+labse,test,zh,raw,2974,89,0
+labse,test,fr,raw,2974,94,0

@@ -1,0 +1,5 @@
+dataset,checkpoint,language,n_examples,max_length,n_over_limit,pct_over_limit,max_tokens,mean_tokens
+ntrex,labse,en,1997,256,0,0.0,97,28.69754631947922
+ntrex,labse,ar,1997,256,0,0.0,115,35.07210816224337
+ntrex,labse,zh,1997,256,0,0.0,159,41.64296444667001
+ntrex,labse,fr,1997,256,0,0.0,122,35.950926389584374

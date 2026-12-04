@@ -1,0 +1,5 @@
+dataset,checkpoint,language,n_examples,max_length,n_over_limit,pct_over_limit,max_tokens,mean_tokens
+mlama,labse,en,1725,64,0,0.0,21,9.954782608695652
+mlama,labse,ar,1725,64,0,0.0,28,11.965797101449276
+mlama,labse,zh,1725,64,0,0.0,32,14.567536231884057
+mlama,labse,fr,1725,64,0,0.0,25,11.995942028985507

@@ -1,0 +1,24 @@
+{
+  "dataset": "mlama",
+  "checkpoint": "me5_base",
+  "group": "supervised_upper_bound",
+  "repo": "intfloat/multilingual-e5-base",
+  "revision_requested": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "revision_resolved": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "lambda_metadata": null,
+  "epoch": 0,
+  "recorded_steps": 0,
+  "weights_sha256": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+  "dense_sha256": null,
+  "has_dense_head": false,
+  "layers": [
+    9,
+    12
+  ],
+  "n_examples": 1725,
+  "max_length": 64,
+  "batch_size": 32,
+  "dtype": "float32",
+  "torch": "2.14.1+cu130",
+  "gpu": "Tesla T4"
+}

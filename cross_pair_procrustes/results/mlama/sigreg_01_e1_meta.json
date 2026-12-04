@@ -1,0 +1,24 @@
+{
+  "dataset": "mlama",
+  "checkpoint": "sigreg_01_e1",
+  "group": "5lang_sigreg_01",
+  "repo": "maktzgls/bert-jepa-sigreg-opus100-5lang-sigreg",
+  "revision_requested": "42bca7e62db0d8991d38e291e27a2eae567d5358",
+  "revision_resolved": "42bca7e62db0d8991d38e291e27a2eae567d5358",
+  "lambda_metadata": 0.1,
+  "epoch": 1,
+  "recorded_steps": 3125,
+  "weights_sha256": "6d9d552ffcfa2573d752b34016c3d86caf717a7256690030753e08f8273e667c",
+  "dense_sha256": null,
+  "has_dense_head": false,
+  "layers": [
+    9,
+    12
+  ],
+  "n_examples": 1725,
+  "max_length": 64,
+  "batch_size": 32,
+  "dtype": "float32",
+  "torch": "2.14.1+cu130",
+  "gpu": "Tesla T4"
+}

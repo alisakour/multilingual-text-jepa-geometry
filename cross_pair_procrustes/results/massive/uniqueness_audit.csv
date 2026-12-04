@@ -1,0 +1,5 @@
+dataset,language,n_examples,n_unique,n_duplicates,pct_duplicates
+massive,en,2974,2970,4,0.13449899125756556
+massive,ar,2974,2907,67,2.2528581035642232
+massive,zh,2974,2921,53,1.7821116341627439
+massive,fr,2974,2943,31,1.0423671822461331

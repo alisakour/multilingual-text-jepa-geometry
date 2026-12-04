@@ -1,0 +1,24 @@
+{
+  "dataset": "mlama",
+  "checkpoint": "opus_mono15",
+  "group": "15lang_opus",
+  "repo": "maktzgls/bert-jepa-infonce-monolingual-15lang-opus100-15lang-infonce-monolingual",
+  "revision_requested": "main",
+  "revision_resolved": "95c06884dab482d3194c4fae8c9649383aba335f",
+  "lambda_metadata": 1.0,
+  "epoch": 10,
+  "recorded_steps": 21870,
+  "weights_sha256": "641e7b341cdf703cc7b0969a3d4548dc2454a0da53cc5fd72a6c45a9ca00742d",
+  "dense_sha256": null,
+  "has_dense_head": false,
+  "layers": [
+    9,
+    12
+  ],
+  "n_examples": 1725,
+  "max_length": 64,
+  "batch_size": 32,
+  "dtype": "float32",
+  "torch": "2.14.1+cu130",
+  "gpu": "Tesla T4"
+}
