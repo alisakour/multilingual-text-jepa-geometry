@@ -1,0 +1,23 @@
+{
+  "run_id": "seed17_rerun_01",
+  "role": "unit",
+  "input_sha256": {
+    "training_results.zip": "415f4b21710c53260cf25876ca21c279ca189299e471d4568e0ab98c97ec42e1",
+    "sigreg_layer_ablation_seed_17_massive_rerun_results.zip": "39d9ed4100b4978d5a3c13ad43bcf9ae853328e378d0cf108ec34557fe2b28f7",
+    "pr11_reference_results.zip": "145fe3d29c472c2b0e31ece572bdb9d868317539cf6e2bf2f3ab42bdfbb1a503"
+  },
+  "pr11_reference_metadata_keys_matched": 35,
+  "encoder_hashes_matched": 5,
+  "training_updates": 400,
+  "validation_rows": 240,
+  "classifier_candidates": 200,
+  "prediction_rows": 475840,
+  "language_scores": 160,
+  "zero_shot_summaries": 40,
+  "paired_rows": 40,
+  "selected_upper_boundary": 24,
+  "matched_original_batch_records": 400,
+  "length_audit_rows": 30,
+  "paired_bootstrap_contrasts": 6,
+  "scope": "Archived numerical checks only; encoder files and feature arrays not included."
+}
