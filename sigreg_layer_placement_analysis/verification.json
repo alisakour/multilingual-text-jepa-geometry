@@ -1,0 +1,27 @@
+{
+  "archive_sha256": {
+    "sigreg_layer_ablation_seed_17_results.zip": "145fe3d29c472c2b0e31ece572bdb9d868317539cf6e2bf2f3ab42bdfbb1a503",
+    "sigreg_layer_calibration_robustness_results.zip": "e6f960974e1c2f784d68d0856aefc939be57574db6a12c91577637a95af211b4",
+    "sigreg_layer_calibration_results.zip": "91388638095fb2c8895dd7878eae0de006000fb55a82c6abf7312402fa2acd98",
+    "sigreg_replication_seed_17_results.zip": "8dc681332c60a7a85f2b52b56ab2b5ffc3bb9c4a4c797f3259afea86c3ef0053"
+  },
+  "conditions_completed": 7,
+  "successful_updates": 700,
+  "attempts": 703,
+  "validation_rows": 420,
+  "replay_checks_passed": 40,
+  "initial_calibration_rows": 300,
+  "robustness_calibration_rows": 760,
+  "fresh_fp16_l9_l12_ratio": {
+    "scaled": 0.8114804472360666,
+    "unit": 0.6698773593339302
+  },
+  "scaled_l12_prior_r1_pct": 52.96875000000001,
+  "scaled_l12_current_r1_pct": 24.6875,
+  "scaled_l12_difference_pp": -28.281250000000007,
+  "same_start_weight_hash": true,
+  "same_train_sample_hash": true,
+  "same_validation_sample_hash": true,
+  "massive_results": "not available; not run in this audit",
+  "checkpoint_weights": "not included"
+}
