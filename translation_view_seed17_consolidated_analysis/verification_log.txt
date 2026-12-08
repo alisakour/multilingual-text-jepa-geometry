@@ -1,0 +1,10 @@
+PASS: four archives; five training histories and encoder identity records; 500 updates; 60 geometry rows
+PASS: 571008 predictions; 192 language scores; 48 zero-shot summaries; shared test IDs and labels
+PASS: 240 recorded converged candidates; 48 selections; 19 at C=1000
+PASS: 80 paired contrasts; 2000 resamples, seed 42
+NOTE: feature_identity split hashes differ; exported split audits match; train/dev feature identity not independently verified.
+NOTE: geometry derived from saved validation records; no model inference, refitting or independent dev-score computation.
+6a32580d64bfc37cd962e67304b6b7be66be130891a0d7157870e2bfc80985f5 translation_view_massive_primary_results.zip
+42648d31a34c7ef8042f16e59d3acfabd200c8b178ed59b833b97f4b3412fcef ali_translation_view_massive_results.zip
+98fe39ab9d0f13a357026841117a8b1c6cdc0112f66fa4d76e4aff1ab5147f84 translation_view_training_audit.zip
+6619724f59d3951719228ad2fd2ba0f9f5e17f588be9d5c42a085f7766886d0b ali_translation_view_training_logs.zip
