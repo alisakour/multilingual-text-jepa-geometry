@@ -29,4 +29,4 @@ The distribution copy passed notebook-format and Python syntax checks. Its manif
 | Calibration manifest | `aa245fe8f7d6f0b307a5c48ae14ce3fbaafe75b103eff6f3c667153456b43dc3` |
 | Sample manifest | `17e57f59239309925c711f5b0536d327dc5faa81db86ceed6e138629f49150a5` |
 
-The MASSIVE evaluation notebook is not included. The parent analysis directory contains the archived downstream results and numerical verifier.
+The [MASSIVE evaluation notebooks](massive_evaluation/README.md) cover feature extraction and CPU probes. The parent analysis directory contains the archived downstream results and numerical verifier.
