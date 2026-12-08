@@ -13,7 +13,7 @@ The recovered primary notebooks record completion of 18 verified feature files a
 
 ## Split identity
 
-The primary notebooks calculate `feature_identity.split_hashes` as SHA-256 of `df.to_csv(index=False).encode('utf-8')` for each aligned split. This covers ordered IDs, intents, scenarios and the four utterance columns. The separate split audit hashes newline-joined IDs in order. The expected full-CSV hashes in the two notebooks match the primary archived values. All three complementary feature hashes match the corresponding ID-only audit hashes. This is consistent with different hash conventions; Ali's exact executed notebook and full-CSV hashes have not been recovered. The train/dev feature arrays have not been independently compared across the two runs.
+The primary notebooks calculate `feature_identity.split_hashes` as SHA-256 of `df.to_csv(index=False).encode('utf-8')` for each aligned split. This covers ordered IDs, intents, scenarios and the four utterance columns. The separate split audit hashes newline-joined IDs in order. The expected full-CSV hashes in the two notebooks match the primary archived values. All three complementary feature hashes match the corresponding ID-only audit hashes. Ali confirmed that the complementary `split_hashes` were copied from the `id_sha256` column of `split_audit.csv`, which hashes newline-joined IDs rather than the full table. The recorded hash discrepancy is therefore explained by the different conventions. The complementary executed notebook and full-CSV hashes have not been recovered. The train/dev feature arrays have not been independently compared across the two runs.
 
 ## Archived results
 
