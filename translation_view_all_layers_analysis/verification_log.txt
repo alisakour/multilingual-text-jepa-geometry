@@ -1,0 +1,8 @@
+PASS: four archive SHA-256 checksums
+PASS: 1,440 candidates; 288 selected classifiers; all converged
+PASS: 3,426,048 predictions; 1,152 language scores; 288 zero-shot summaries
+PASS: geometry margin arithmetic and target-language aggregation
+Overlap primary 285504 / 285504
+Overlap complementary 276234 / 285504
+PASS: focused paired bootstrap 62 contrasts
+PASS: figures written; original archive manifest preserved
