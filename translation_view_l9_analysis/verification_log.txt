@@ -1,0 +1,4 @@
+PASS: four L9 archive SHA-256 checksums
+PASS: L9 training logs, calibration, geometry, and gradient diagnostics verified
+PASS: 480 candidates; 96 selected probes; 1,142,016 L9 predictions; 384 scores; 672 geometry rows
+PASS: L9 vs L12 layer_summary, peaks, and paired_bootstrap_contrasts verified
