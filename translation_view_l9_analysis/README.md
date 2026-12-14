@@ -1,6 +1,6 @@
 # Translation-view objectives at Layer 9: training and all-layer MASSIVE comparison against Layer 12
 
-Run `xlmr_base_seed17_l9_training`; evaluation `massive_seed17_all_layers`. Tests applying the translation-view alignment losses (`mlm_mse` and `mlm_mse_sigreg`) to clean L9 CLS representations (`layer=9`) instead of L12, leaving encoder blocks 10-12 free for masked language modeling, and compares all 12 layers against our L12 runs (`translation_view_all_layers_analysis` in PR #14).
+Run `xlmr_base_seed17_l9_training`; evaluation `massive_seed17_all_layers`. Tests applying the translation-view alignment losses (`mlm_mse` and `mlm_mse_sigreg`) to clean L9 CLS representations (`layer=9`) instead of L12, and compares all 12 layers against our L12 runs (`translation_view_all_layers_analysis` in PR #14).
 
 ## L9 calibration and training summary
 
@@ -16,14 +16,16 @@ At step 100 on OPUS-100 validation pairs, L9 retrieval rises (`mlm_mse`: `34.38%
 
 ### Zero-shot macro-F1 (%) across key layers
 
-| Setup | Mean-Centered Peak (Layer / F1) | Mean-Centered L9 | Mean-Centered L10 | Mean-Centered L12 | CLS-Centered L8 | CLS-Centered L12 | CLS-Raw L12 |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| XLM-R base | L10 / 42.95 | 37.13 | 42.95 | 37.64 | 31.80 | 43.60 | 40.80 |
-| MLM only | L7 / 41.75 | 41.39 | 35.92 | 31.64 | 29.84 | 36.61 | 38.43 |
-| L12 MLM + MSE | L7 / 41.47 | 40.13 | 36.78 | 31.86 | 32.61 | 36.27 | 31.88 |
-| **L9 MLM + MSE** | **L6 / 42.43** | 39.98 | 37.46 | 32.26 | **36.38** | 34.18 | **37.17** |
-| L12 MLM + MSE + SIGReg | L6 / 41.53 | 39.87 | 36.90 | 30.91 | 29.34 | 34.16 | **40.30** |
-| **L9 MLM + MSE + SIGReg** | **L6 / 42.04** | 40.65 | 36.49 | 32.69 | **36.23** | 33.80 | 37.67 |
+| Setup | Mean-Centered Peak (Layer / F1) | Mean-Centered L9 | Mean-Centered L10 | Mean-Centered L12 | CLS-Centered L8 | CLS-Centered L9 | CLS-Centered L12 | CLS-Raw L12 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| XLM-R base | L10 / 42.95 | 37.13 | 42.95 | 37.64 | 31.80 | 29.83 | 43.60 | 40.80 |
+| MLM only | L7 / 41.75 | 41.39 | 35.92 | 31.64 | 29.84 | 29.76 | 36.61 | 38.43 |
+| L12 MLM + MSE | L7 / 41.47 | 40.13 | 36.78 | 31.86 | 32.61 | 28.01 | 36.27 | 31.88 |
+| **L9 MLM + MSE** | **L6 / 42.43** | 39.98 | 37.46 | 32.26 | **36.38** | 31.42 | 34.18 | **37.17** |
+| L12 MLM + MSE + SIGReg | L6 / 41.53 | 39.87 | 36.90 | 30.91 | 29.34 | 31.43 | 34.16 | **40.30** |
+| **L9 MLM + MSE + SIGReg** | **L6 / 42.04** | 40.65 | 36.49 | 32.69 | **36.23** | 32.27 | 33.80 | 37.67 |
+
+*(Note: Among all six models in PR #14, L12 `mlm_sigreg` also reaches `35.59%` at L8 and `33.05%` at L9 under centered CLS, outperforming both L9-trained runs at L9 itself.)*
 
 ### Key paired bootstrap contrasts (L9 minus L12, 2,000 resamples, seed 42)
 
@@ -39,9 +41,9 @@ At step 100 on OPUS-100 validation pairs, L9 retrieval rises (`mlm_mse`: `34.38%
 
 ## Key takeaways
 
-1. **Both L9 runs improve intermediate-layer CLS and reduce L10 centroid offset:** Under centered CLS, both `L9_mse` (`36.38%`, `+3.77 pp`) and `L9_mse_sigreg` (`36.23%`, `+6.88 pp`) peak strongly at L8 and beat all L12/baseline models across L8-L10. Under centered mean pooling at L10, `centroid_offset_l2` decreases for both (`0.7235 -> 0.7071` for MSE; `0.7314 -> 0.7063` for MSE+SIGReg) and `centroid_margin` rises (`0.3263 -> 0.3377` and `0.3207 -> 0.3324`).
-2. **Upper-block transfer drop persists under MLM:** Despite improved centroid geometry at L10, the L10-L12 centered mean drop relative to `XLM-R base` persists (`L10-L9 change vs base`: `-8.35 pp` for `L9_mse`, `-9.98 pp` for `L9_mse_sigreg`), confirming that MLM on upper blocks L10-L12 remains the main driver of the L10-L12 covariate shift even when alignment losses are moved to L9.
-3. **Opposite effects at raw L12 CLS:** Freeing L12 from MSE lifts raw L12 CLS macro-F1 by `+5.28 pp` (`31.88% -> 37.17%`) and English raw L12 CLS by `+10.68 pp` (`54.70% -> 65.38%`), whereas moving MSE+SIGReg out of L12 drops raw L12 CLS by `-2.62 pp` (`40.30% -> 37.67%`) back near `mlm_only` (`38.43%`), showing that direct L12 SIGReg was responsible for preventing raw L12 CLS anisotropy.
+1. **Both L9 runs improve centered CLS at L8 and L10 and reduce L10 centroid offset:** Under centered CLS, both `L9_mse` (`36.38%`, `+3.77 pp` vs. L12 MSE) and `L9_mse_sigreg` (`36.23%`, `+6.88 pp` vs. L12 MSE+SIGReg) peak at L8 and outperform all PR #14 L12 models at L8 and L10 (though L12 `mlm_sigreg` at `33.05%` remains higher at L9 itself). Under centered mean pooling at L10, `centroid_offset_l2` decreases for both (`0.7235 -> 0.7071` for MSE; `0.7314 -> 0.7063` for MSE+SIGReg) and `centroid_margin` rises (`0.3263 -> 0.3377` and `0.3207 -> 0.3324`).
+2. **Upper-block transfer drop persists across both placements:** Despite improved centroid geometry at L10, the L10-L12 centered mean drop relative to `XLM-R base` persists (`L10-L9 change vs base`: `-8.35 pp` for `L9_mse`, `-9.98 pp` for `L9_mse_sigreg`). Together with the `mlm_only` drop, this pattern is consistent with continued MLM or upper-block adaptation driving the L10-L12 transfer shift even when alignment losses are moved out of L12, though these experiments do not directly isolate the causal effect of MLM on blocks 10-12.
+3. **Opposite effects at raw L12 CLS:** Freeing L12 from MSE lifts raw L12 CLS macro-F1 by `+5.28 pp` (`31.88% -> 37.17%`) and English raw L12 CLS by `+10.68 pp` (`54.70% -> 65.38%`), whereas moving MSE+SIGReg out of L12 drops raw L12 CLS by `-2.62 pp` (`40.30% -> 37.67%`) back near `mlm_only` (`38.43%`), consistent with direct L12 SIGReg helping break raw L12 CLS anisotropy.
 
 ## Verification
 
@@ -49,3 +51,5 @@ At step 100 on OPUS-100 validation pairs, L9 retrieval rises (`mlm_mse`: `34.38%
 python -m pip install -r requirements.txt
 python analyze_results.py
 ```
+
+When `../translation_view_all_layers_analysis/archives/` (from PR #14) is present or `L12_ARCHIVE_DIR` is set, `analyze_results.py` also verifies the L12 reference archive SHA-256 checksums and recomputes all 64 paired bootstrap contrasts end-to-end.
