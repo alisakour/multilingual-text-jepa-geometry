@@ -162,7 +162,7 @@ saved_peaks = pd.read_csv(ROOT / 'observed_test_peaks.csv').sort_values(['checkp
 pd.testing.assert_frame_equal(calc_peaks, saved_peaks, check_dtype=False, rtol=1e-9, atol=1e-8)
 print('PASS: layer_summary, l12_reference_layer_summary, and 24 observed_test_peaks verified', flush=True)
 
-# 4. Verify L12 archive hashes and recompute all 64 paired bootstrap contrasts when L12 archives are available
+# 4. Verify L12 archive hashes and recompute all 68 paired bootstrap contrasts when L12 archives are available
 l12_dir_env = os.environ.get('L12_ARCHIVE_DIR')
 l12_dir = Path(l12_dir_env) if l12_dir_env else (ROOT.parent / 'translation_view_all_layers_analysis' / 'archives')
 l12_files = list(manifest['l12_reference_archives'].items())
@@ -223,5 +223,5 @@ if all((l12_dir / n).is_file() for n, _ in l12_files):
     print(f'PASS: {len(calc_boot)} paired bootstrap contrasts recomputed and verified against L12 archives', flush=True)
 else:
     saved_boot = pd.read_csv(ROOT / 'paired_bootstrap_contrasts.csv')
-    assert len(saved_boot) == 64
-    print('NOTE: L12 reference archives not found locally; skipped L12 checksum and bootstrap recomputation (64 archived rows present)', flush=True)
+    assert len(saved_boot) == 68
+    print('NOTE: L12 reference archives not found locally; skipped L12 checksum and bootstrap recomputation (68 archived rows present)', flush=True)

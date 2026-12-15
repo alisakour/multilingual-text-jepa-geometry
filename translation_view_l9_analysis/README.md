@@ -52,4 +52,4 @@ python -m pip install -r requirements.txt
 python analyze_results.py
 ```
 
-When `../translation_view_all_layers_analysis/archives/` (from PR #14) is present or `L12_ARCHIVE_DIR` is set, `analyze_results.py` also verifies the L12 reference archive SHA-256 checksums and recomputes all 64 paired bootstrap contrasts end-to-end.
+When `../translation_view_all_layers_analysis/archives/` (from PR #14) is present or `L12_ARCHIVE_DIR` is set, `analyze_results.py` also verifies the L12 reference archive SHA-256 checksums and recomputes all 68 paired bootstrap contrasts end-to-end.
