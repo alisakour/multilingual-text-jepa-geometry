@@ -1,0 +1,12 @@
+{
+  "l9_archives": {
+    "ali_l9_training_logs.zip": "39230f17939e3edb35271e8b8459395be1ca81660650c1e24814dfb9420aa460",
+    "translation_view_l9_primary_training_audit.zip": "50cb8d36835eff717401dead5b8654fac0abcb5fa2f196b0e54cd4650f2fa33d",
+    "translation_view_massive_all_layers_l9_complementary_results.zip": "da0f6aefed94178007edadcaccfe1fa5a1b72333da7462403ed326701987447a",
+    "translation_view_massive_all_layers_l9_primary_results.zip": "4058719d22aaa6d809609d66644eb83372e3c51c303d143e0b4f1d4c959ab488"
+  },
+  "l12_reference_archives": {
+    "translation_view_massive_all_layers_primary_results.zip": "4a66f63d8919006e7a266844135d0d8ba6a06e2fb29b3d33f3c21cb0ac3d1e89",
+    "translation_view_massive_all_layers_complementary_results.zip": "7ec0dcd78d9c0f2b2c7c26da360a72c6b401d3d267481a1aab9ea0473e92aa73"
+  }
+}
