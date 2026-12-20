@@ -1,0 +1,5 @@
+PASS: No-MLM archive verified (SHA=b51c525a5609..., sklearn=1.6.1, 240/240 converged, 571,008 predictions exact).
+Self-test vs PR #14 paired_bootstrap_contrasts.csv: PASS (<1e-7 pp)
+Total paired bootstrap contrasts: 95
+Archive SHA-256 (no_mlm_mse_sigreg_seed17_results.zip): b51c525a560922acf5f82f942016501b04d88f9080468d565b34b4916e07da0d
+No-MLM encoder SHA-256: b8abbdfa9c771117a15255ea397cafd588c11d0ed07f1d2e2e87f4d082b5f49b
