@@ -1,0 +1,2 @@
+checkpoint,n_logged,median_pred_norm,median_sigreg_norm,median_pred_to_sigreg_ratio,min_pred_to_sigreg_ratio,max_pred_to_sigreg_ratio,mean_preclip_norm,min_preclip_norm,max_preclip_norm
+l12_mse_sigreg_nomlm,11,13.30702212507663,9.487644528501592,1.4002577627393644,0.5397565397037942,12.528404124759074,13.794829368591309,4.18842887878418,19.7967586517334
