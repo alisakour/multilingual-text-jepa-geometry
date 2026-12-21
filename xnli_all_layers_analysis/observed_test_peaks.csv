@@ -1,0 +1,13 @@
+checkpoint,protocol,pooling,layer,macro_f1
+l12_mlm_mse_sigreg,centered,cls,9,46.39068364274193
+l12_mlm_only,centered,cls,9,45.29223871870306
+l9_mlm_mse_sigreg,centered,cls,8,46.1975309867207
+l12_mlm_mse_sigreg,centered,mean,10,43.16887484191543
+l12_mlm_only,centered,mean,10,43.74680753271971
+l9_mlm_mse_sigreg,centered,mean,8,43.45173704231914
+l12_mlm_mse_sigreg,raw,cls,12,36.98487483741442
+l12_mlm_only,raw,cls,12,37.551543209725736
+l9_mlm_mse_sigreg,raw,cls,12,35.268781660172344
+l12_mlm_mse_sigreg,raw,mean,4,43.34701300438494
+l12_mlm_only,raw,mean,9,45.374417708476166
+l9_mlm_mse_sigreg,raw,mean,10,44.71306460516629
