@@ -1,0 +1,11 @@
+PASS archive SHA-256: d90934b8f2c0ad48aa567a61baf2d082295d5437c6ec038a5100a10c9e110f77
+PASS 3 conditions; 144 probes; 720 converged fits; 576 language scores
+PASS 2,885,760 predictions; scores recomputed from saved labels/predictions
+PASS zero-shot aggregation and split metadata
+Saved observed_test_peaks.csv, paired_bootstrap_contrasts.csv and 4 SVG figures
+ layer         checkpoint     baseline  delta_f1_pp  ci_lower  ci_upper  resamples  seed
+     7 l12_mlm_mse_sigreg l12_mlm_only      -10.854   -11.605   -10.095       1000    42
+     7  l9_mlm_mse_sigreg l12_mlm_only      -10.093   -10.848    -9.309       1000    42
+    12 l12_mlm_mse_sigreg l12_mlm_only       -3.974    -4.721    -3.248       1000    42
+    12  l9_mlm_mse_sigreg l12_mlm_only       -5.103    -5.780    -4.306       1000    42
+PASS keyed layer summary and candidate selection checks
