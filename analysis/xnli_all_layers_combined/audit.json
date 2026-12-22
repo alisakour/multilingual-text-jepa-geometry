@@ -1,0 +1,40 @@
+{
+  "archives": [
+    {
+      "role": "primary",
+      "file": "xnli_all_layers_primary_results (1).zip",
+      "sha256": "d90934b8f2c0ad48aa567a61baf2d082295d5437c6ec038a5100a10c9e110f77",
+      "predictions": 2885760,
+      "configurations": 144
+    },
+    {
+      "role": "complementary",
+      "file": "xnli_all_layers_complementary_results.zip",
+      "sha256": "bb3efacc32b25b25eeabd0b4ed7d36495a80d851148ef3e64230a2b6f659f33b",
+      "predictions": 4809600,
+      "configurations": 240
+    },
+    {
+      "role": "public_baselines",
+      "file": "xnli_all_layers_public_baselines_results.zip",
+      "sha256": "5bcf187c25e021141e4074a9260b8d0667324b36f9c83101ed9ce3d8847236fb",
+      "predictions": 4849680,
+      "configurations": 242
+    }
+  ],
+  "dataset_identity": {
+    "dataset_hashes": {
+      "mnli_train_12k": "c1cdd3008bbbc192141ca4d369baa008a4422adbcc34b2832af6759c50568aed",
+      "xnli_dev_en": "c56036a921bb2894c38c696526c5c9d4d36cb7c321966ce865bb3aa627943715",
+      "xnli_test_en": "b86b4a69c7f14264a09129b72bdfa068dd1ad2983d600bbddf4ca088c78858dd",
+      "xnli_test_ar": "ba66a280ef15edbc5584af8d8fc79e9b2aaea6b942345ce56e1b2f7b0353f87d",
+      "xnli_test_zh": "5870bdee8b3ffd483b2176249636d1b87761ef36560855df3801627f232a3b93",
+      "xnli_test_fr": "c6417a2694ac8ec555ab07ddba36902ebfbf602940f9cb124984518cfc512dbe"
+    },
+    "mnli_revision": "da70db2af9d09693783c3320c4249840212ee221",
+    "xnli_revision": "b8dd5d7af51114dbda02c0e3f6133f332186418e"
+  },
+  "verified_configurations": 626,
+  "bootstrap_resamples": 1000,
+  "seed": 42
+}
